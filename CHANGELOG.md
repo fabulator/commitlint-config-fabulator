@@ -1,6 +1,22 @@
 # Change Log
 All notable changes to this project will be documented in this file.
 
+## v6.4.0 (2026-12-06)
+### Changed
+- [b3a4c70](https://github.com/fabulator/commitlint-config-fabulator/commit/b3a4c7014f6b55a2409643dcbdbddce711f5aa15) Update Node.js to >=26.14.0 (#243)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>
+- [b96c899](https://github.com/fabulator/commitlint-config-fabulator/commit/b96c899301f294563f518d560023ad8a1692cc30) Update dev dependency eslint-config-fabulator to v7  (#242)
+
+* Changed: Update dev dependency eslint-config-fabulator to v7 NO_RELEASE
+
+* Fixed: Eslint rule
+
+---------
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>
+Co-authored-by: Michal Ozogán <michal@ozogan.eu>
+
 ## v6.3.0 (2026-11-24)
 ### Changed
 - [74ede72](https://github.com/fabulator/commitlint-config-fabulator/commit/74ede7294c7129851feec901b100d46dcef06951) Update Node.js to v26 (#240)
