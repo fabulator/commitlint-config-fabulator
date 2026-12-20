@@ -1,6 +1,12 @@
 # Change Log
 All notable changes to this project will be documented in this file.
 
+## v6.6.0 (2026-12-20)
+### Changed
+- [2be48a2](https://github.com/fabulator/commitlint-config-fabulator/commit/2be48a28623fab8acf5b84e6268bf1484968a44b) Update Node.js to >=26.15.1 (#245)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>
+
 ## v6.5.0 (2026-12-11)
 ### Changed
 - [c0741cc](https://github.com/fabulator/commitlint-config-fabulator/commit/c0741cc9209c49df8fae3cb7a53ead4da283ff51) Update Node.js to >=26.15.0 (#244)
